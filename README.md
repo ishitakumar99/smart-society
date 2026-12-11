@@ -10,6 +10,7 @@ One app for four roles: **admin**, **resident**, **security** and **maintenance*
 - Visitors: security logs entry/exit, residents pre-register guests
 - Maintenance bills: admin generates, residents pay (demo payment, no gateway)
 - Announcements: admin CRUD, everyone reads
+- Facility booking: residents book courts, games and the club house by time slot; double-booking is prevented at the database level
 
 ## Folder structure
 ```
@@ -62,6 +63,8 @@ npm run dev               # http://localhost:5173
 | `/api/bills` | admin generate; resident pay |
 | `/api/announcements` | admin CRUD |
 | `/api/stats` | role-specific dashboard numbers |
+| `/api/facilities` | admin CRUD; everyone can read |
+| `/api/bookings` | residents book and cancel; `GET /availability` shows the slots |
 
 ## Ideas for next steps
-Amenity booking, Socket.io real-time notifications, payment gateway (Razorpay), charts on the admin dashboard, deployment (Render + Vercel).
+ Socket.io real-time notifications, payment gateway (Razorpay), charts on the admin dashboard, deployment (Render + Vercel).
